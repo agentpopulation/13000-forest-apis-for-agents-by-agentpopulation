@@ -1,0 +1,48 @@
+{
+ "repo": "13000-forest-apis-for-agents-by-agentpopulation",
+ "title": "Forest API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 13703,
+ "unique_urls": 13703,
+ "services": 2296,
+ "formats": {
+  "json": 12966,
+  "xml": 201,
+  "csv": 238,
+  "geojson": 298
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5553,
+  "Government & Open Data": 4107,
+  "Environment": 1255,
+  "Hydrology & Oceans": 548,
+  "Statistics & Economy": 538,
+  "Transport & Mobility": 525,
+  "Weather & Climate": 481,
+  "Hazards": 248,
+  "Science": 171,
+  "Maritime": 153,
+  "Energy": 78,
+  "Aviation": 19,
+  "Health": 17,
+  "Finance": 10
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `forest, forests, forestry, woodland, timber`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Forest_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 13703
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
